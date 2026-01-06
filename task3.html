@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title>JavaScript Popup Programs</title>
+    <script>
+        // (a) Display Date in Textbox
+        function displayDate() {
+            document.getElementById("dateBox").value = new Date();
+        }
+
+        // (b) Sum of first and last digit
+        function sumFirstLast() {
+            let n = prompt("Enter a number:");
+            let first = parseInt(n[0]);
+            let last = parseInt(n[n.length - 1]);
+            alert("Sum of first and last digit = " + (first + last));
+        }
+
+        // (c) Multiplication table using alert
+        function multiplicationTable() {
+            let n = prompt("Enter a number:");
+            let result = "";
+            for (let i = 1; i <= 10; i++) {
+                result += n + " x " + i + " = " + (n * i) + "\n";
+            }
+            alert(result);
+        }
+
+        // (d) Sum of entire n numbers using confirm
+        function sumNumbers() {
+            let sum = 0;
+            let n;
+            do {
+                n = parseInt(prompt("Enter a number:"));
+                sum += n;
+            } while (confirm("Do you want to add another number?"));
+            alert("Sum of all numbers = " + sum);
+        }
+    </script>
+</head>
+<body>
+    <h2>JavaScript POP-UP Box Programs</h2>
+
+    <!-- (a) -->
+    <button onclick="displayDate()">Display Date</button>
+    <input type="text" id="dateBox"><br><br>
+
+    <!-- (b) -->
+    <button onclick="sumFirstLast()">Sum of First & Last Digit</button><br><br>
+
+    <!-- (c) -->
+    <button onclick="multiplicationTable()">Multiplication Table</button><br><br>
+
+    <!-- (d) -->
+    <button onclick="sumNumbers()">Sum of N Numbers</button>
+</body>
+</html>
